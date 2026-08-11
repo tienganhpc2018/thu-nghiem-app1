@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Global Success Worksheet Generator -English 9 TS10",
+  "description": "Tạo worksheet tiếng Anh chuẩn A4 cho học sinh THCS Việt Nam từ ảnh chụp sách giáo khoa",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
